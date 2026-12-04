@@ -3,337 +3,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Выпускной 2026</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
-
+<meta name="theme-color" content="#090909">
+<title>THE NBHD — Countdown</title>
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Montserrat',sans-serif;
-}
-
-body{
-    background:#0f0f0f;
-    color:white;
-    overflow-x:hidden;
-}
-
-.hero{
-    min-height:100vh;
-    background:
-    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-    url("https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=2000");
-    background-size:cover;
-    background-position:center;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:20px;
-}
-
-.hero-content{
-    animation:fadeUp 1.5s ease;
-}
-
-.hero h1{
-    font-size:4rem;
-    color:#FFD700;
-}
-
-.hero p{
-    font-size:1.3rem;
-    margin-top:20px;
-}
-
-.scroll{
-    margin-top:40px;
-    font-size:.9rem;
-    opacity:.8;
-}
-
-section{
-    padding:90px 10%;
-}
-
-.title{
-    text-align:center;
-    color:#FFD700;
-    margin-bottom:50px;
-    font-size:2.5rem;
-}
-
-.card{
-    background:#1a1a1a;
-    border:1px solid rgba(255,215,0,.2);
-    border-radius:20px;
-    padding:30px;
-    max-width:900px;
-    margin:auto;
-}
-
-.invitation-text{
-    text-align:center;
-    line-height:1.8;
-    font-size:1.1rem;
-}
-
-.countdown{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    flex-wrap:wrap;
-}
-
-.time-box{
-    background:#1a1a1a;
-    padding:25px;
-    border-radius:15px;
-    min-width:120px;
-    text-align:center;
-}
-
-.time-box span{
-    display:block;
-    font-size:2rem;
-    font-weight:700;
-    color:#FFD700;
-}
-
-.info-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
-
-.info-item{
-    background:#1a1a1a;
-    padding:25px;
-    border-radius:15px;
-}
-
-.info-item h3{
-    color:#FFD700;
-    margin-bottom:10px;
-}
-
-.timeline{
-    max-width:700px;
-    margin:auto;
-}
-
-.event{
-    background:#1a1a1a;
-    margin:15px 0;
-    padding:20px;
-    border-left:4px solid #FFD700;
-    border-radius:10px;
-}
-
-.form{
-    max-width:500px;
-    margin:auto;
-}
-
-input,select{
-    width:100%;
-    padding:15px;
-    margin-bottom:15px;
-    border:none;
-    border-radius:10px;
-}
-
-button{
-    width:100%;
-    padding:15px;
-    border:none;
-    border-radius:10px;
-    background:#FFD700;
-    color:black;
-    font-weight:bold;
-    cursor:pointer;
-}
-
-footer{
-    text-align:center;
-    padding:50px 20px;
-    background:#090909;
-}
-
-.gold{
-    color:#FFD700;
-}
-
-@keyframes fadeUp{
-    from{
-        opacity:0;
-        transform:translateY(50px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#090909;--fg:#f3f1ec;--muted:#9b9993;--line:rgba(255,255,255,.19)}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Manrope,Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.glow{position:fixed;width:70vw;height:70vw;max-width:900px;max-height:900px;left:50%;top:48%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(105,105,105,.13),transparent 65%);pointer-events:none}
+main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;padding:28px clamp(20px,5vw,72px) 24px}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:17px;font:11px 'DM Mono',monospace;letter-spacing:.16em;color:var(--muted)}
+.brand{color:var(--fg);font-weight:500;letter-spacing:.23em}
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 0 60px}
+.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:.32em;color:var(--muted);text-transform:uppercase;margin-bottom:24px}
+h1{font-size:clamp(42px,9.2vw,132px);line-height:.86;letter-spacing:-.085em;font-weight:800;margin:0;text-transform:uppercase}
+h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(243,241,236,.75)}
+.subtitle{font:12px 'DM Mono',monospace;letter-spacing:.24em;color:var(--muted);margin-top:27px;text-transform:uppercase}
+.rule{width:1px;height:54px;background:linear-gradient(transparent,var(--muted),transparent);margin:35px 0}
+.date{font-size:clamp(15px,2vw,21px);font-weight:500;letter-spacing:.1em}
+.date small{display:block;font:10px 'DM Mono',monospace;letter-spacing:.25em;color:var(--muted);margin-top:9px}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(65px,120px));gap:clamp(12px,4vw,45px);margin-top:42px}
+.unit{display:flex;flex-direction:column;align-items:center}
+.num{font:clamp(38px,7vw,76px) 'DM Mono',monospace;letter-spacing:-.09em;font-variant-numeric:tabular-nums}
+.label{font:9px 'DM Mono',monospace;letter-spacing:.22em;color:var(--muted);margin-top:8px}
+.note{font-size:12px;color:var(--muted);margin-top:40px;letter-spacing:.05em}
+.bottom{display:flex;justify-content:space-between;align-items:end;border-top:1px solid var(--line);padding-top:17px;font:10px 'DM Mono',monospace;letter-spacing:.13em;color:var(--muted)}
+.bottom strong{color:var(--fg);font-weight:400}
+.pulse{display:inline-block;width:6px;height:6px;border-radius:50%;background:#eee;margin-right:8px;box-shadow:0 0 12px #fff;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media(max-width:520px){main{padding:20px 18px 18px}.top,.bottom{font-size:9px}.countdown{grid-template-columns:repeat(4,1fr);gap:8px}.num{font-size:clamp(30px,9vw,48px)}.label{font-size:8px;letter-spacing:.12em}.hero{padding:55px 0}.note{max-width:260px;line-height:1.7}}
 </style>
 </head>
 <body>
-
-<section class="hero">
-<div class="hero-content">
-    <h1>🎓 Выпускной 2026</h1>
-    <p>Приглашаем вас разделить с нами один из самых важных вечеров нашей жизни</p>
-    <div class="scroll">↓ Пролистайте вниз ↓</div>
-</div>
-</section>
-
-<section>
-<h2 class="title">Приглашение</h2>
-
-<div class="card invitation-text">
-Дорогие друзья и близкие!<br><br>
-
-11 лет школьной жизни подходят к концу. За это время было много
-ярких моментов, побед, открытий и незабываемых воспоминаний.
-
-Мы будем рады видеть вас на нашем выпускном вечере и вместе
-отпраздновать завершение этого важного этапа.
-</div>
-</section>
-
-<section>
-<h2 class="title">До начала осталось</h2>
-
-<div class="countdown">
-<div class="time-box">
-<span id="days">00</span>
-Дней
-</div>
-
-<div class="time-box">
-<span id="hours">00</span>
-Часов
-</div>
-
-<div class="time-box">
-<span id="minutes">00</span>
-Минут
-</div>
-
-<div class="time-box">
-<span id="seconds">00</span>
-Секунд
-</div>
-</div>
-</section>
-
-<section>
-<h2 class="title">Информация</h2>
-
-<div class="info-grid">
-
-<div class="info-item">
-<h3>📅 Дата</h3>
-20 июня 2026
-</div>
-
-<div class="info-item">
-<h3>🕕 Время</h3>
-18:00
-</div>
-
-<div class="info-item">
-<h3>📍 Место</h3>
-Ресторан «Название»
-</div>
-
-<div class="info-item">
-<h3>👔 Дресс-код</h3>
-Elegant / Black & Gold
-</div>
-
-</div>
-</section>
-
-<section>
-<h2 class="title">Программа вечера</h2>
-
-<div class="timeline">
-
-<div class="event">
-18:00 — Сбор гостей
-</div>
-
-<div class="event">
-19:00 — Торжественная часть
-</div>
-
-<div class="event">
-20:00 — Праздничный ужин
-</div>
-
-<div class="event">
-21:00 — Фотосессия
-</div>
-
-<div class="event">
-22:00 — Танцы и развлечения
-</div>
-
-<div class="event">
-00:00 — Завершение вечера
-</div>
-
-</div>
-</section>
-
-<section>
-<h2 class="title">Подтверждение присутствия</h2>
-
-<div class="form">
-
-<input type="text" placeholder="Ваше имя">
-
-<select>
-<option>Буду присутствовать</option>
-<option>К сожалению, не смогу прийти</option>
-</select>
-
-<button>Отправить</button>
-
-</div>
-</section>
-
-<footer>
-<h2 class="gold">Спасибо за то, что были частью нашей истории ❤️</h2>
-<br>
-<p>Выпускной 2026</p>
-</footer>
-
+<div class="glow"></div>
+<main>
+  <header class="top"><div class="brand">THE NBHD</div><div>LIVE EXPERIENCE / 2027</div></header>
+  <section class="hero">
+    <div class="eyebrow"><span class="pulse"></span>THE WAIT IS ALMOST OVER</div>
+    <h1>THE<br><span>NEIGHBOURHOOD</span></h1>
+    <div class="subtitle">ONE NIGHT · ONE MEMORY · FOREVER</div>
+    <div class="rule"></div>
+    <div class="date">25 JULY 2027 · 19:00<small>LOCAL TIME · ASTANA / UTC+5</small></div>
+    <div class="countdown" aria-label="Countdown">
+      <div class="unit"><div class="num" id="days">000</div><div class="label">DAYS</div></div>
+      <div class="unit"><div class="num" id="hours">00</div><div class="label">HOURS</div></div>
+      <div class="unit"><div class="num" id="minutes">00</div><div class="label">MINUTES</div></div>
+      <div class="unit"><div class="num" id="seconds">00</div><div class="label">SECONDS</div></div>
+    </div>
+    <div class="note" id="message">Counting every second until the lights go down.</div>
+  </section>
+  <footer class="bottom"><div> <strong>SOONER THAN IT FEELS.</strong></div><div>EST. 2027 &nbsp; / &nbsp; <strong>✦</strong></div></footer>
+</main>
 <script>
-
-const targetDate = new Date("June 20, 2026 18:00:00").getTime();
-
-setInterval(() => {
-
-const now = new Date().getTime();
-const distance = targetDate - now;
-
-const days = Math.floor(distance/(1000*60*60*24));
-const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
-const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
-const seconds = Math.floor((distance%(1000*60))/1000);
-
-document.getElementById("days").innerText = days;
-document.getElementById("hours").innerText = hours;
-document.getElementById("minutes").innerText = minutes;
-document.getElementById("seconds").innerText = seconds;
-
-},1000);
-
+const target = new Date('2027-07-25T19:00:00+05:00').getTime();
+const $ = id => document.getElementById(id);
+function tick(){
+  let diff = target - Date.now();
+  if(diff <= 0){
+    $('days').textContent='000'; $('hours').textContent='00';
+    $('minutes').textContent='00'; $('seconds').textContent='00';
+    $('message').textContent='TONIGHT IS THE NIGHT.';
+    return;
+  }
+  const d=Math.floor(diff/86400000); diff%=86400000;
+  const h=Math.floor(diff/3600000); diff%=3600000;
+  const m=Math.floor(diff/60000); diff%=60000;
+  const s=Math.floor(diff/1000);
+  $('days').textContent=String(d).padStart(3,'0');
+  $('hours').textContent=String(h).padStart(2,'0');
+  $('minutes').textContent=String(m).padStart(2,'0');
+  $('seconds').textContent=String(s).padStart(2,'0');
+}
+tick(); setInterval(tick,1000);
 </script>
-
 </body>
 </html>
